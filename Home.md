@@ -20,7 +20,8 @@ INSTALLING EXTENSION FOR POSTMAN
 
 INSTALLING GO
 
-![WhatsApp Image 2024-05-04 at 22 10 43_221e0dda](https://github.com/LAKSHMYSR/7376212CB126-GoLang-1Credit/assets/168922430/aa819a4d-dd7a-4a40-9704-dbd01e25b522)
+![WhatsApp Image 2024-05-04 at 22 10 43_221e0dda](https://github.com/LAKSHMYSR/7376212CB126-GoLang-1Credit/assets/168922430/b2d7fc9c-69b3-42a9-b2b6-49115a56eba5)
+
 
 
 
