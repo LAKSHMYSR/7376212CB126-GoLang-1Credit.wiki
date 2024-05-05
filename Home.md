@@ -40,6 +40,10 @@ docker ps,
 docker pull nginx,
 docker run -idt nginx,
 docker ps,
+
+![image](https://github.com/LAKSHMYSR/7376212CB126-GoLang-1Credit/assets/168922430/c5ba1d6d-63ef-4809-a010-8afafa45d782)
+
+
 ![image](https://github.com/LAKSHMYSR/7376212CB126-GoLang-1Credit/assets/168922430/15fdbc09-6ba6-4a3c-8128-72aa2d69a855)
 
 
