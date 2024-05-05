@@ -34,12 +34,12 @@ GO PROGRAM
 ![image](https://github.com/LAKSHMYSR/7376212CB126-GoLang-1Credit/assets/168922430/6c15c077-7469-494c-bc23-91d9b2012c62)
 
 DOCKER COMMANDS USED IN CMD
-docker version
-docker images
-docker ps
-docker pull nginx
-docker run -idt nginx
-docker ps
+docker version,
+docker images,
+docker ps,
+docker pull nginx,
+docker run -idt nginx,
+docker ps,
 
 DOCKER WORKS
 ![image](https://github.com/LAKSHMYSR/7376212CB126-GoLang-1Credit/assets/168922430/6161b14b-d328-40c2-816e-6ff2341e1524)
