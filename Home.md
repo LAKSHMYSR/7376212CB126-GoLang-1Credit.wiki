@@ -57,13 +57,26 @@ DOCKER WORKS
 
 ![image](https://github.com/LAKSHMYSR/7376212CB126-GoLang-1Credit/assets/168922430/90a92968-2bc1-452f-8413-40c1a63d0122)
 
+TO PUSH IT INTO GITHUB
+INSTALL GIT,
+SIGN IN GIT WITH GITHUB USERNAME PASSWORD,
+FOLLOW THE FOLLOWING COMMANDS
 
+git init
 
+git config --global user.email "srlakshmyram@gmail.com"
 
+git config --global user.name "LAKSHMYSR"
 
+git commit -m "first commit"
 
+git remote add origin https://github.com/LAKSHMYSR/7376212CB126-GoLang-1Credit.git
 
+git branch -M main
 
+git push -u origin main
+
+![image](https://github.com/LAKSHMYSR/7376212CB126-GoLang-1Credit/assets/168922430/fb43f9e1-8f43-4fb9-afa9-c37dee26232d)
 
 
 
